@@ -35,7 +35,6 @@
                         <li><a href="#inicio">Inicio</a></li>
                         <li><a href="#productos">Productos</a></li>
                         <li><a href="#beneficios">Beneficios</a></li>
-                        <li><a href="#oferta">Oferta</a></li>
                         <li><a href="#contacto">Contacto</a></li>
 
                     </ul>
@@ -55,7 +54,7 @@
 
 
   <!--========= SECCIÓN DE HERO ==========-->
-  <section class="intro" aria-labelledby="intro-title">
+  <section class="intro" aria-labelledby="intro-title" id="inicio">
       <p class="intro-eyebrow">BIENVENIDO A ROLL THE FILM</p>
       <h1 class="intro-title" id="intro-title">CONECTA<br><span>CON PELICULAS</span></h1>
       <p class="intro-description">Every frame tells a story</p>
@@ -70,7 +69,7 @@
 
 
       <!-- VIDEO -->
-      <article class="media-card media-cardvideo" data-video-card>
+      <article class="media-card media-card-video" data-video-card>
         <!-- Sustituye el archivo de video por el tuyo. Se recomienda MP4  -->
         <video
           class="media-card media-card-video"
@@ -205,7 +204,7 @@
               <h3>In the Mood for Love </h3>
               <p class="price">$200 MXN</p>
               <p class="description">Love in silence. A beautiful unfinished longing.</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver producto</button>
+              <button type="button" class="btn card" onclick="openModal('modal-love')">Ver producto</button>
             </div>
           </article>
 
@@ -217,7 +216,7 @@
               <h3>Lady Bird</h3>
               <p class="price">$200 MXN</p>
               <p class="description">Growing pains. A love letter to home and becoming.</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver producto</button>
+              <button type="button" class="btn card" onclick="openModal('modal-bird')">Ver producto</button>
             </div>
           </article>
 
@@ -229,7 +228,7 @@
               <h3>Blue Velvet</h3>
               <p class="price">$200 MXN</p>
               <p class="description">Sweet darkness. Beauty hiding beneath the surface.</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver producto</button>
+              <button type="button" class="btn card" onclick="openModal('modal-velvet')">Ver producto</button>
             </div>
           </article>
 
@@ -241,7 +240,7 @@
       <section id="diferenciador" class="unicos">
       <div class="container">
         <div class="section-heading reveal">
-          <h2>¿Por qué elegirnos?</h2>
+          <h2 id="beneficios">¿Por qué elegirnos?</h2>
         </div>
 
 
@@ -432,6 +431,72 @@
           <li>Una atmósfera íntima y atemporal.</li>
         </ul>
         <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir un poster de Bones and All)">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL PARA TARJETA 4 -->
+  <div id="modal-love" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-love">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/IMG6.jpg" alt="Poster de In the Mood for Love">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-love')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-love">In the Mood for Love</h2>
+        <p class="price">$200 MXN</p>
+        <p>Miradas que dicen todo lo que las palabras callan.</p>
+        <h3>Poster:</h3>
+        <ul>
+          <li>Estética cinematográfica y sofisticada.</li>
+          <li>Colores profundos y nostálgicos.</li>
+          <li>Una esencia romántica y misteriosa.</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir un poster de In the Mood for Love)">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL PARA TARJETA 5 -->
+  <div id="modal-bird" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-bird">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/IMG7.jpg" alt="Poster de Lady Bird">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-bird')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-bird">Lady Bird</h2>
+        <p class="price">$200 MXN</p>
+        <p>Crecer, irse y seguir perteneciendo a algún lugar.</p>
+        <h3>Poster:</h3>
+        <ul>
+          <li>Vibes de coming-of-age.</li>
+          <li>Colores suaves y urbanos.</li>
+          <li>Nostalgia de juventud y libertad.</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir un poster de Lady Bird)">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL PARA TARJETA 6 -->
+  <div id="modal-velvet" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-velvet">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/IMG8.jpg" alt="Poster de Blue Velvet">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-velvet')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-velvet">Blue Velvet</h2>
+        <p class="price">$200 MXN</p>
+        <p>Belleza nostálgica con un lado oscuro y misterioso.</p>
+        <h3>Poster:</h3>
+        <ul>
+          <li>Estética surrealista.</li>
+          <li>Contrastes entre inocencia y oscuridad.</li>
+          <li>Un aire retro y enigmático.</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir un poster de Blue Velvet)">Pedir por WhatsApp</button>
       </div>
     </div>
   </div>
